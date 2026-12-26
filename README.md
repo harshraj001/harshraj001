@@ -1,52 +1,37 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+<h1 align="center">Hey 👋 I'm Harsh</h1>
 
-###
+<p align="center">I build web apps, Android apps and tools that use AI.<br>Creating bugs since 2015.</p>
 
-<p align="left">My name is Harsh and I'm a student, from Lovely Professional University.</p>
+<p align="center">
+  <a href="https://harshraj001.github.io"><img src="assets/tv.webp" width="100%" alt="An old Videocon TV with a whole computer running inside it: a desktop, my projects, and a game. Click to use it."></a>
+</p>
 
-###
+<h3 align="center"><a href="https://harshraj001.github.io">▶ Sit down and use the TV</a></h3>
 
-<h2 align="left">About me</h2>
+<p align="center">It works. There are seven games on it, and the knobs are real.</p>
 
-###
+## My projects
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/harshraj001/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://twitter.com/critikex" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  </a>
-  <a href="https://www.instagram.com/h.o.r.i.o.n/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-</div>
+<p align="center">
+  <a href="https://priceprawl.project67.qzz.io"><img src="assets/priceprawl.svg" width="272" alt="PricePrawl. Paste a shop link. It says buy now, or wait."></a>
+  <a href="https://cors-ninja.project67.qzz.io"><img src="assets/corsninja.svg" width="272" alt="Cors-Ninja. Your own CORS proxy, with the safety built in."></a>
+  <a href="https://github.com/harshraj001/ClipperVX"><img src="assets/clippervx.svg" width="272" alt="ClipperVX. Turns long videos into short vertical clips."></a>
+  <a href="https://github.com/harshraj001/FluxRate"><img src="assets/fluxrate.svg" width="272" alt="FluxRate. A currency converter for Android that works offline."></a>
+  <a href="https://github.com/harshraj001/CareBridge"><img src="assets/carebridge.svg" width="272" alt="CareBridge. One app for patients, doctors and caregivers."></a>
+  <a href="https://github.com/harshraj001/AquaVision"><img src="assets/aquavision.svg" width="272" alt="AquaVision. Groundwater levels across India, through time."></a>
+  <a href="https://github.com/harshraj001/VoiceStressAnalyzer"><img src="assets/voiceease.svg" width="272" alt="VoiceEase. Hears the stress in a voice and helps it settle."></a>
+  <a href="https://harshraj001.github.io/?open=explorer:Games"><img src="assets/games.svg" width="272" alt="The games. Seven of them, all inside the TV."></a>
+</p>
 
-###
+## I code with
 
+<kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>Python</kbd> <kbd>Java</kbd> <kbd>Kotlin</kbd> <kbd>C++</kbd> <kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>React</kbd> <kbd>Node.js</kbd> <kbd>Three.js</kbd> <kbd>Jetpack Compose</kbd> <kbd>Cloudflare Workers</kbd>
 
-###
+## Say hello
 
-<p align="left">✨ Creating bugs since 2015.<br>🧬 I'm currently exploring life.<br>🎯 Goals: Happy Life<br>🎲 Fun fact: Above goal is not possible in corporate job.</p>
+<a href="https://www.linkedin.com/in/harshraj001/"><img src="assets/linkedin.svg" height="34" alt="LinkedIn"></a>
+<a href="https://twitter.com/critikex"><img src="assets/twitter.svg" height="34" alt="Twitter"></a>
+<a href="https://www.instagram.com/h.o.r.i.o.n/"><img src="assets/instagram.svg" height="34" alt="Instagram"></a>
 
-###
-
-<h2 align="left">I code with</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-</div>
-
-###
+🎯 Goal: a happy life.<br>
+🎲 Fun fact: that is not possible in a corporate job.
